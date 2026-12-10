@@ -5,7 +5,7 @@
   <a href="https://www.linkedin.com/in/federicolorrai/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
-> Currently building the future of physiotherapy at **[Akina](https://www.akina.health/)**.
+> Currently seeking for new opportunities! Feel free to get in touch 😊
 
 ## 📫 Let's Connect
 
